@@ -1,0 +1,140 @@
+{
+    "airdrop": [
+        {
+            "nama": "Wallet Airdrop Utama",
+            "address": "0xa"
+        },
+        {
+            "nama": "Wallet Airdrop 1",
+            "address": "0xb"
+        },
+        {
+            "nama": "Wallet Airdrop 2",
+            "address": "0xc"
+        },
+        {
+            "nama": "Wallet Airdrop 3",
+            "address": "0xd"
+        },
+        {
+            "nama": "Wallet Airdrop 4",
+            "address": "0xe"
+        },
+        {
+            "nama": "Wallet Airdrop 5",
+            "address": "0xf"
+        },
+        {
+            "nama": "Wallet Airdrop 6",
+            "address": "0x394eb87624b4fadb4ed0011918699f256c423cbf"
+        },
+        {
+            "nama": "Wallet Airdrop 7",
+            "address": "0xg"
+        },
+        {
+            "nama": "Wallet Airdrop 8",
+            "address": "0xh"
+        },
+        {
+            "nama": "Wallet Airdrop 9",
+            "address": "0xi"
+        },
+        {
+            "nama": "Wallet Airdrop 10",
+            "address": "0xj"
+        }
+    ],
+    "gacha": [
+        {
+            "nama": "Wallet Gacha Utama",
+            "address": "0xa"
+        },
+        {
+            "nama": "Wallet Gacha 1",
+            "address": "0xb"
+        },
+        {
+            "nama": "Wallet Gacha 2",
+            "address": "0xc"
+        },
+        {
+            "nama": "Wallet Gacha 3",
+            "address": "0xd"
+        },
+        {
+            "nama": "Wallet Gacha 4",
+            "address": "0xe"
+        },
+        {
+            "nama": "Wallet Gacha 5",
+            "address": "0xf"
+        },
+        {
+            "nama": "Wallet Gacha 6",
+            "address": "0xg"
+        },
+        {
+            "nama": "Wallet Gacha 7",
+            "address": "0xh"
+        },
+        {
+            "nama": "Wallet Gacha 8",
+            "address": "0xi"
+        },
+        {
+            "nama": "Wallet Gacha 9",
+            "address": "0xj"
+        },
+        {
+            "nama": "Wallet Gacha 10",
+            "address": "0xk"
+        }
+    ],
+    "mint": [
+        {
+            "nama": "Wallet Mint Utama",
+            "address": "0xa"
+        },
+        {
+            "nama": "Wallet Mint 1",
+            "address": "0xb"
+        },
+        {
+            "nama": "Wallet Mint 2",
+            "address": "0xc"
+        },
+        {
+            "nama": "Wallet Mint 3",
+            "address": "0xd"
+        },
+        {
+            "nama": "Wallet Mint 4",
+            "address": "0xe"
+        },
+        {
+            "nama": "Wallet Mint 5",
+            "address": "0xf"
+        },
+        {
+            "nama": "Wallet Mint 6",
+            "address": "0xg"
+        },
+        {
+            "nama": "Wallet Mint 7",
+            "address": "0xh"
+        },
+        {
+            "nama": "Wallet Mint 8",
+            "address": "0xi"
+        },
+        {
+            "nama": "Wallet Mint 9",
+            "address": "0xj"
+        },
+        {
+            "nama": "Wallet Mint 10",
+            "address": "0xk"
+        }
+    ]
+}
